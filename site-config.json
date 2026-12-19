@@ -1,0 +1,32 @@
+{
+  "shopName": "Shreenathji Jewellers",
+  "slug": "shreenathji-jewellers",
+  "preset": "jewelry",
+  "tagline": "Gold, Silver & Platinum Showroom Since 1995",
+  "city": "Godhra, Gujarat",
+  "address": "Near Adumbar Kuva, Soniwada, Shera, Godhra, Gujarat 389001",
+  "storeTimings": "Mon-Sat: 10AM - 8PM, Sun: Closed",
+  "whatsappNumber": "919924241413",
+  "phoneDisplay": "+91 99242 41413",
+  "email": "",
+  "instagramHandle": "@shreenathji_jewellers_godhra",
+  "instagramUrl": "https://www.instagram.com/shreenathji_jewellers_godhra/",
+  "logoUrl": "./logo.png",
+  "colors": {
+    "primary": "#7F1D1D",
+    "primaryDark": "#531313",
+    "primaryLight": "#9B4F4F",
+    "heroBg": "#3D0E0E",
+    "footerBg": "#300B0B",
+    "secondary": "#FEF2F2",
+    "accent": "#D4AF37",
+    "accentLight": "#E3CB7D",
+    "accentDark": "#A5892B"
+  },
+  "sanity": {
+    "projectId": "58l2k377",
+    "dataset": "production",
+    "apiVersion": "2024-05-01"
+  },
+  "web3formsKey": ""
+}
